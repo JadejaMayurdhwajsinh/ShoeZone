@@ -1,0 +1,118 @@
+.categories-page,
+.brands-page {
+  padding-bottom: 60px;
+}
+
+.categories-page h1,
+.brands-page h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.page-subtitle {
+  color: var(--secondary);
+  margin-bottom: 32px;
+}
+
+.category-card-large {
+  display: block;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.category-image-large {
+  position: relative;
+  height: 280px;
+}
+
+.category-image-large img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.category-card-large:hover img {
+  transform: scale(1.1);
+}
+
+.category-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 24px;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+  color: white;
+}
+
+.category-overlay h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.category-overlay p {
+  font-size: 14px;
+  opacity: 0.8;
+  margin-bottom: 12px;
+}
+
+.shop-now {
+  font-weight: 600;
+  color: white;
+  transition: letter-spacing 0.3s ease;
+}
+
+.category-card-large:hover .shop-now {
+  letter-spacing: 2px;
+}
+
+/* Brand Card Large */
+.brand-card-large {
+  background: white;
+  border-radius: 16px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.brand-card-large:hover {
+  transform: translateY(-8px);
+}
+
+.brand-logo {
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.brand-logo img {
+  max-width: 150px;
+  max-height: 80px;
+  object-fit: contain;
+}
+
+.brand-logo span {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.brand-card-large h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.brand-card-large p {
+  color: var(--secondary);
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.brand-card-large .btn {
+  margin-top: auto;
+}

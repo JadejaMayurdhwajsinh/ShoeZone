@@ -1,0 +1,179 @@
+.order-success-page {
+  padding: 60px 0;
+  min-height: 70vh;
+  background: var(--light);
+}
+
+.success-card {
+  max-width: 700px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 16px;
+  padding: 48px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.success-icon {
+  width: 100px;
+  height: 100px;
+  background: #dcfce7;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 24px;
+}
+
+.success-icon svg {
+  font-size: 50px;
+  color: #22c55e;
+}
+
+.success-card h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+  color: var(--dark);
+}
+
+.order-id {
+  font-size: 18px;
+  color: var(--secondary);
+  margin-bottom: 32px;
+}
+
+.order-id strong {
+  color: var(--primary);
+}
+
+.order-summary,
+.shipping-info,
+.order-status-info {
+  text-align: left;
+  margin-bottom: 24px;
+  padding: 20px;
+  background: var(--light);
+  border-radius: 12px;
+}
+
+.order-summary h3,
+.shipping-info h3,
+.order-status-info h3 {
+  font-size: 16px;
+  margin-bottom: 16px;
+  color: var(--dark);
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--gray);
+  font-size: 14px;
+}
+
+.summary-item:last-child {
+  border-bottom: none;
+}
+
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 12px;
+  margin-top: 12px;
+  border-top: 2px solid var(--gray);
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.shipping-info p {
+  margin: 4px 0;
+  color: var(--secondary);
+}
+
+.shipping-info p strong {
+  color: var(--dark);
+}
+
+/* Status Timeline */
+.status-timeline {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+}
+
+.status-timeline::before {
+  content: '';
+  position: absolute;
+  top: 20px;
+  left: 10%;
+  right: 10%;
+  height: 3px;
+  background: var(--gray);
+  z-index: 0;
+}
+
+.status-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+  z-index: 1;
+}
+
+.status-step svg {
+  width: 40px;
+  height: 40px;
+  padding: 10px;
+  background: var(--gray);
+  border-radius: 50%;
+  color: var(--secondary);
+}
+
+.status-step.active svg {
+  background: #22c55e;
+  color: white;
+}
+
+.status-step span {
+  font-size: 12px;
+  color: var(--secondary);
+}
+
+.status-step.active span {
+  color: var(--dark);
+  font-weight: 600;
+}
+
+.success-actions {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  margin-top: 32px;
+}
+
+@media (max-width: 768px) {
+  .success-card {
+    padding: 32px 20px;
+    margin: 0 16px;
+  }
+
+  .success-actions {
+    flex-direction: column;
+  }
+
+  .success-actions .btn {
+    width: 100%;
+  }
+
+  .status-timeline {
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;
+  }
+
+  .status-timeline::before {
+    display: none;
+  }
+}
